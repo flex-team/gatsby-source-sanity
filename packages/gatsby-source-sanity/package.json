@@ -51,7 +51,7 @@
     "gatsby-core-utils": "^4.5.0",
     "gatsby-plugin-utils": "^4.5.0",
     "get-stream": "^6.0.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "oneline": "^1.0.3",
     "pumpify": "^2.0.1",
     "rxjs": "^6.6.7",
